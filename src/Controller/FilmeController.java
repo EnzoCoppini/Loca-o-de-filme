@@ -116,7 +116,23 @@ public class FilmeController {
             );
         }
     }
+    public void buscarFilmePorTitulo(Scanner sc){
 
+        if (filmeService.listarFilmes().isEmpty()){
+            System.out.println("Nenhum filme cadastrado");
+            return;
+        }
 
+        System.out.print("Digite o nome do titulo que está buscando: ");
+        String titulo = sc.nextLine();
 
+        Filme filme = filmeService.buscarPorTitulo(titulo);
+
+        if (filme!= null){
+            System.out.println("Filme encontrado\n");
+            System.out.println(filme);
+        }else {
+            System.out.println("Nenhum filme encontrado com esse titulo");
+        }
+    }
 }
