@@ -17,7 +17,7 @@ public class Main {
         do {
 
 
-            System.out.println("\n\n\n1: cadastrar filme");
+            System.out.println("\n\n1: cadastrar filme");
             System.out.println("2: remover filme");
             System.out.println("3: editar filme");
             System.out.println("4: listar filmes");
@@ -43,6 +43,7 @@ public class Main {
                     System.out.println("\n\n-----Editar filme-----");
                     filmeController.atualizarFilme(sc);
                     break;
+
                 case 4:
                 filmeController.listarFilmes();
             }
