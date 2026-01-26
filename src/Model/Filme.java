@@ -79,5 +79,14 @@ public class Filme {
         this.anoLancamento = anoLancamento;
     }
 
+    @Override
+    public String toString() {
+        return "\nTitulo: " + titulo +
+                " \nDuração: " + duracao +
+                " \nGênero: " + genero +
+                " \nDescrição: " + descricao +
+                " \nIdade minima: " + idadeMinima +
+                " \nAno Lançamento: " + anoLancamento ;
+    }
 
 }
