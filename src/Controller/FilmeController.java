@@ -22,7 +22,7 @@ public class FilmeController {
         System.out.print("Titulo: ");
         filme.setTitulo(sc.nextLine());
 
-        System.out.print("Duração (ex: 02:20)");
+        System.out.print("Duração (ex: 02:20): ");
         filme.setDuracao(LocalTime.parse(sc.nextLine()));
 
         System.out.print("Gênero: ");
@@ -71,23 +71,25 @@ public class FilmeController {
 
         Filme filmeAtualizado = new Filme();
 
-        System.out.print("Titulo: ");
+        System.out.println("Filme encontrado");
+
+        System.out.print("Novo titulo: ");
         filmeAtualizado.setTitulo(sc.nextLine());
 
-        System.out.print("Duração: ");
+        System.out.print("Nova duração: ");
         filmeAtualizado.setDuracao(LocalTime.parse(sc.nextLine()));
 
-        System.out.print("Gênero: ");
+        System.out.print("Novo gênero: ");
         filmeAtualizado.setGenero(sc.nextLine());
 
-        System.out.print("Descrição: ");
+        System.out.print("Nova descrição: ");
         filmeAtualizado.setDescricao(sc.nextLine());
 
-        System.out.println("Idade minima: ");
+        System.out.print("Nova idade minima: ");
         filmeAtualizado.setIdadeMinima(sc.nextInt());
 
-        System.out.println("Ano de lançamento: ");
-        filmeAtualizado.setIdadeMinima(sc.nextInt());
+        System.out.print("Novo ano de lançamento: ");
+        filmeAtualizado.setAnoLancamento(sc.nextInt());
 
         sc.nextLine();
 
@@ -99,17 +101,18 @@ public class FilmeController {
     public void listarFilmes(){
 
         if (filmeService.listarFilmes().isEmpty()){
-            System.out.println("Nenhum filme cadastrado");
+            System.out.println("\n\nNenhum filme cadastrado");
 
         }
         for (Filme f : filmeService.listarFilmes()){
             System.out.println(
-                            "Titulo: " + f.getTitulo() +
-                            " Duração: " + f.getDuracao() +
-                            " Gênero: " + f.getGenero() +
-                            " Descrição: " + f.getDescricao() +
-                            " Idade minima: " + f.getIdadeMinima() +
-                            " Ano Lançamento: " + f.getAnoLancamento()
+                    "\n--------------------" +
+                            "\nTitulo: " + f.getTitulo() +
+                            " \nDuração: " + f.getDuracao() +
+                            " \nGênero: " + f.getGenero() +
+                            " \nDescrição: " + f.getDescricao() +
+                            " \nIdade minima: " + f.getIdadeMinima() +
+                            " \nAno Lançamento: " + f.getAnoLancamento()
             );
         }
     }
