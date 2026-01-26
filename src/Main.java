@@ -21,7 +21,7 @@ public class Main {
             System.out.println("2: remover filme");
             System.out.println("3: editar filme");
             System.out.println("4: listar filmes");
-            System.out.println("5: Buscar filme por nome");
+            System.out.println("5: Buscar filme por titulo");
             System.out.println("6: Fechar programa");
             System.out.printf("Escolha a opção que deseja realizar: ");
             resposta1 = sc.nextInt();
@@ -46,6 +46,10 @@ public class Main {
 
                 case 4:
                 filmeController.listarFilmes();
+                break;
+
+                case 5:
+                    filmeController.buscarFilmePorTitulo(sc);
             }
 
         }while (resposta1 != 6);
