@@ -27,8 +27,11 @@ public class Main {
             resposta1 = sc.nextInt();
             sc.nextLine();
 
-            switch (resposta1) {
+            if(resposta1 > 6){
+                System.out.println("\n\nOpção não encontrada, tente novamente");
+            }
 
+            switch (resposta1) {
                 case 1:
                     System.out.println("\n\n----- Cadastrar filme -----");
                     filmeController.cadastrarFilme(sc);
@@ -52,7 +55,7 @@ public class Main {
                     filmeController.buscarFilmePorTitulo(sc);
             }
 
-        }while (resposta1 != 6);
+        }while (resposta1 != 6 );
 
         System.out.println("Programa encerrado");
     }
